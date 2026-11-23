@@ -15,6 +15,7 @@ in
   config = lib.mkIf (config.atoms.system.enable && cfg.enable) {
     boot.supportedFilesystems = [ "ntfs" ];
     boot.loader = {
+      timeout = 15;
       efi.canTouchEfiVariables = lib.mkDefault true;
       systemd-boot.enable = false;
       grub =
