@@ -67,5 +67,7 @@ in
       SystemMaxUse = "500M";
       MaxRetentionSec = "1month";
     };
+
+    systemd.user.settings.Manager.DefaultTimeoutStopSec = "20s";
   };
 }
