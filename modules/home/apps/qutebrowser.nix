@@ -40,7 +40,7 @@ in
 
           # nix related
           pkgs = "https://search.nixos.org/packages?channel=unstable&query={}";
-          opts = "https://search.nüschtos.de/options?query={}";
+          opts = "https://search.nixos.org/options?channel=unstable&query={}";
           noogle = "https://noogle.dev/q/?term={}";
           nixwiki = "https://wiki.nixos.org/w/index.php?search={}";
           archwiki = "https://wiki.archlinux.org/index.php?search={}";
