@@ -142,11 +142,11 @@
         "nixpkgs-lib": "nixpkgs-lib"
       },
       "locked": {
-        "lastModified": 1790898470,
-        "narHash": "sha256-zTwuwezD0w3hpga6a6P8emidzAZFyWqlNeRBlpWOOl8=",
+        "lastModified": 1793576659,
+        "narHash": "sha256-V1h85lUaJBQoHFrB2vpXZOE0Ju1MYSnIpsehoVZYlDo=",
         "owner": "hercules-ci",
         "repo": "flake-parts",
-        "rev": "024633cd702b10285db5cb19b40ad48d2399ba60",
+        "rev": "ea2630b7470978622c7689a1ff75d2b389175399",
         "type": "github"
       },
       "original": {
@@ -357,11 +357,11 @@
     },
     "nixpkgs-lib": {
       "locked": {
-        "lastModified": 1790477367,
-        "narHash": "sha256-oujbxmVKDhci2E4EM3KyAbRUgp5/IsCoiA/LfEF7OOk=",
+        "lastModified": 1793504054,
+        "narHash": "sha256-ThkfL3D/FhCiZFc9+3BtxwuMmpuK+/bGtXCSo1+yVew=",
         "owner": "nix-community",
         "repo": "nixpkgs.lib",
-        "rev": "f7cd230690d9fc982d06129f9189b101fddcfa3b",
+        "rev": "7851ba61fd862b277cb6a9cef37394bc18bb94e4",
         "type": "github"
       },
       "original": {
@@ -445,11 +445,11 @@
         "tree-sitter-manager-nvim": "tree-sitter-manager-nvim"
       },
       "locked": {
-        "lastModified": 1791733449,
-        "narHash": "sha256-K30LeN6jStRcTRHUPY7T9Nh40Dug/23rwGwrI0MmNSw=",
+        "lastModified": 1796045962,
+        "narHash": "sha256-wv4fMMlJPCDQeRg3zU79diAYrmQFmXWRQHpIZZE9TsA=",
         "owner": "lowerc4s3",
         "repo": "nvx",
-        "rev": "4308be4daac22cdadb78951d41dd3ecd5e9c4d31",
+        "rev": "e08f235b94aa829882d0925b7429c97c1494a7f2",
         "type": "github"
       },
       "original": {
@@ -681,11 +681,11 @@
     "tree-sitter-manager-nvim": {
       "flake": false,
       "locked": {
-        "lastModified": 1790639765,
-        "narHash": "sha256-OYxgK9A0QhyaXsQEFfa5VzYRpRx4Hcwk/0NImGjdIrM=",
+        "lastModified": 1795660630,
+        "narHash": "sha256-VNg4typtPjdpUeoujPEueaLqHr115AciswCpU8iXKqY=",
         "owner": "romus204",
         "repo": "tree-sitter-manager.nvim",
-        "rev": "d93782393d7d4b48ddbdbcb0fdff6f8cb8d7043a",
+        "rev": "81d83444d3ad56f613b70510a54313b44963a868",
         "type": "github"
       },
       "original": {
