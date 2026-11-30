@@ -1,11 +1,12 @@
 { pkgs, pname, ... }:
 let
-  unwrapped = pkgs.callPackage ./unwrapped.nix { inherit pname; };
+  unwrapped = pkgs.callPackage ./unwrapped.nix { pname = "${pname}-unwrapped"; };
 in
 pkgs.callPackage (
   { buildFHSEnv, ... }:
   buildFHSEnv {
-    inherit (unwrapped) pname version meta;
+    inherit pname;
+    inherit (unwrapped) version meta;
 
     multiPkgs =
       p: with p; [

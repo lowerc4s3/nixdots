@@ -8,10 +8,10 @@
 }:
 stdenv.mkDerivation rec {
   inherit pname;
-  version = "nightly.2026-02-23";
+  version = "0.26.1";
   src = fetchurl {
-    url = "https://github.com/chaiNNer-org/chaiNNer-nightly/releases/download/2026-02-23/chaiNNer-ubuntu-latest-${version}.deb";
-    hash = "sha256-NHl4gVq3RlqwEONEWJgLPCLsIlxrlvK2r97fHFhahxM=";
+    url = "https://github.com/chaiNNer-org/chaiNNer/releases/download/v0.26.1/chaiNNer_${version}-x64-linux-debian.deb";
+    hash = "sha256-Gs+kXKJ6OL6FwcNZml6UdpOhkCZOJ5yGH17u/wSGoxU=";
   };
 
   nativeBuildInputs = [
