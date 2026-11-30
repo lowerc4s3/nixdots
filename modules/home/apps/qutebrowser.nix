@@ -1,18 +1,17 @@
 {
   config,
   lib,
-  inputs,
+  flake,
   pkgs,
   ...
 }:
 let
   cfg = config.atoms.apps.qutebrowser;
-  pkgs' = import inputs.nixpkgs-qb {
-    inherit (pkgs.stdenv) system;
-    config.allowUnfree = true;
-  };
-  package = pkgs'.qutebrowser.override { enableWideVine = pkgs.config.allowUnfree; };
   inherit (lib) mkIf mkMerge;
+  patched-package = pkgs.qutebrowser.overrideAttrs {
+    patches = [ (flake + /config/8925-fix-hints.patch) ];
+  };
+  package = patched-package.override { enableWideVine = pkgs.config.allowUnfree; };
 in
 {
   options.atoms.apps.qutebrowser = {

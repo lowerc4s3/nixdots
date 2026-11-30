@@ -386,22 +386,6 @@
         "type": "github"
       }
     },
-    "nixpkgs-qb": {
-      "locked": {
-        "lastModified": 1775308435,
-        "narHash": "sha256-vfF7u5xjgxkxUBFHaxoR3Y+FCGT1MFB8agxKBQHbzhc=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "0e9e7de81eedaab584de143f4d200c4829f0b9a2",
-        "type": "github"
-      },
-      "original": {
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "0e9e7de81eedaab584de143f4d200c4829f0b9a2",
-        "type": "github"
-      }
-    },
     "numen": {
       "inputs": {
         "nixpkgs": [
@@ -502,7 +486,6 @@
         "niri": "niri",
         "nix-index-database": "nix-index-database",
         "nixpkgs": "nixpkgs",
-        "nixpkgs-qb": "nixpkgs-qb",
         "nvx": "nvx",
         "pineconemc": "pineconemc",
         "silent-sddm": "silent-sddm",
